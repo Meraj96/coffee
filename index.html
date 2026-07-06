@@ -1,0 +1,51 @@
+<div class="card" id="step1">
+    <h1>☕ Coffee ?</h1>
+    <p>I was wondering...</p>
+    <p>Would you like to grab a coffee sometime? 😊</p>
+
+    <button id="yesBtn">Yes 😊</button>
+    <button id="noBtn">No 😅</button>
+</div>
+
+<div class="card hidden" id="step2">
+    <h2>Yay! 🎉</h2>
+    <p>Choose your preferred café:</p>
+
+    <div>
+    <select id="cafe" onchange="toggleCustomCafe()">
+        <option>Starbucks</option>
+        <option>Café Coffee Day</option>
+        <option>Barista</option>
+        <option>Third Wave Coffee</option>
+        <option value="MY_CHOICE">My Choice 😊</option>
+    </select>
+
+    <br><br>
+
+    <input
+        type="text"
+        id="customCafe"
+        placeholder="Tell me your favorite café ☕"
+        class="hidden"
+    >
+</div>
+
+    <br><br>
+
+    <button onclick="finish()">Continue</button>
+</div>
+
+<div class="card hidden" id="step3">
+    <div class="heart">❤️</div>
+
+    <h2>You Made My Day!</h2>
+
+    <p>
+        Looking forward to sharing good coffee,
+        great conversation, and a wonderful time together ☕✨
+    </p>
+
+    <p>
+        Can't wait to see you 😊
+  </p>
+</div>
